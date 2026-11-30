@@ -1,0 +1,139 @@
+﻿GoTune Player - 제3자 소프트웨어 고지 (Third-Party Notices)
+==============================================================================
+
+GoTune Player에는 아래의 오픈소스 및 제3자 소프트웨어가 들어 있습니다. 각 구성 요소는 고유의
+라이선스에 따라 배포되며, GoTune Player 사용권 계약(EULA.txt)은 이 라이선스들이 여러분에게
+주는 권리를 제한하지 않습니다.
+
+GoTune Player includes the open-source and third-party components listed below. Each is
+distributed under its own license; the GoTune Player EULA does not limit the rights those
+licenses give you.
+
+==============================================================================
+TagLibSharp - GNU Lesser General Public License v2.1 (LGPL-2.1)
+==============================================================================
+
+GoTune Player는 TagLibSharp를 고치지 않고 별도 파일(TagLibSharp.dll)로 사용합니다. 이 파일은 같은
+버전과 호환되는 다른(직접 고친) TagLibSharp.dll로 바꿔 쓸 수 있으며, 이를 위해 GoTune Player 중
+TagLibSharp와 함께 쓰는 부분을 고치거나 역분석해 디버깅하는 것은 허용됩니다.
+TagLibSharp 2.3.0의 소스 코드: https://github.com/Mr-gossida/GoTunePlayer-releases/tree/main/licenses/source
+(원 프로젝트: https://github.com/mono/taglib-sharp , 태그 TaglibSharp-2.3.0.0)
+라이선스 전문: LGPL-2.1.txt
+
+GoTune Player uses TagLibSharp unmodified, as a separate file (TagLibSharp.dll) that you may
+replace with a compatible, modified build. Modifying GoTune Player for your own use with such
+a build, and reverse engineering it to debug those modifications, are permitted.
+
+==============================================================================
+구성 요소 목록 (Components)
+==============================================================================
+
+- BouncyCastle.Cryptography 2.7.0  [MIT]  https://github.com/bcgit/bc-csharp
+- CommunityToolkit.Mvvm 8.4.2  [MIT]  https://github.com/CommunityToolkit/dotnet
+- FluentFTP 55.1.0  [MIT]  https://github.com/robinrodricks/FluentFTP
+- Microsoft.AI.DirectML 1.15.4  [Microsoft Software License Terms]  https://github.com/microsoft/DirectML
+- Microsoft.Extensions.AI.Abstractions 10.2.0  [MIT]  https://github.com/dotnet/extensions
+- Microsoft.Extensions.Configuration 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.Abstractions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.Binder 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.CommandLine 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.EnvironmentVariables 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.FileExtensions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.Json 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Configuration.UserSecrets 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.DependencyInjection 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.DependencyInjection.Abstractions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Diagnostics 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Diagnostics.Abstractions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.FileProviders.Abstractions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.FileProviders.Physical 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.FileSystemGlobbing 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Hosting 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Hosting.Abstractions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging.Abstractions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging.Configuration 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging.Console 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging.Debug 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging.EventLog 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Logging.EventSource 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Options 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Options.ConfigurationExtensions 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.Extensions.Primitives 10.0.14  [MIT]  https://github.com/dotnet/runtime
+- Microsoft.ML.OnnxRuntime.DirectML 1.24.4  [MIT]  https://github.com/microsoft/onnxruntime
+- Microsoft.ML.OnnxRuntime.Managed 1.24.4  [MIT]  https://github.com/microsoft/onnxruntime
+- NAudio.Core 2.2.1  [MIT]  https://github.com/naudio/NAudio
+- NAudio.Wasapi 2.2.1  [MIT]  https://github.com/naudio/NAudio
+- SSH.NET 2026.0.0  [MIT]  https://github.com/sshnet/SSH.NET
+- System.Numerics.Tensors 9.0.0  [MIT]  https://github.com/dotnet/runtime
+- TagLibSharp 2.3.0  [LGPL-2.1-only]  https://github.com/mono/taglib-sharp
+- Velopack 1.2.161  [MIT]  https://github.com/velopack/velopack
+- Whisper.net 1.9.1  [MIT]  https://github.com/sandrohanea/whisper.net
+- Whisper.net.Runtime 1.9.1  [MIT]  https://github.com/sandrohanea/whisper.net
+- Whisper.net.Runtime.Vulkan 1.9.1  [MIT]  https://github.com/sandrohanea/whisper.net
+- WPF-UI 4.3.0  [MIT]  https://github.com/lepoco/wpfui
+- WPF-UI.Abstractions 4.3.0  [MIT]  https://github.com/lepoco/wpfui
+- whisper.cpp / ggml (Whisper.net.Runtime에 포함된 whisper.dll, ggml-*.dll)  [MIT]  https://github.com/ggml-org/whisper.cpp
+- Velopack 설치·업데이트 프로그램 (Setup.exe, Update.exe)  [MIT]  https://github.com/velopack/velopack
+
+앱이 처음 쓸 때 내려받는 모델 (설치 파일에는 들어 있지 않음 / downloaded on first use, not included):
+- OpenAI Whisper 음성 인식 모델 (ggml 형식, https://huggingface.co/ggerganov/whisper.cpp)  [MIT, Copyright (c) 2022 OpenAI]
+- MDX-Net Voc FT 보컬 분리 모델 - Ultimate Vocal Remover(UVR) 프로젝트와 그 개발자들
+  (https://github.com/TRvlvr/model_repo)
+
+별도 파일 (separate files in this folder):
+- LGPL-2.1.txt                    TagLibSharp
+- DirectML-LICENSE.txt            Microsoft.AI.DirectML (DirectML.dll)
+- DirectML-ThirdPartyNotices.txt  Microsoft.AI.DirectML
+- OnnxRuntime-ThirdPartyNotices.txt  Microsoft.ML.OnnxRuntime
+
+==============================================================================
+MIT License
+==============================================================================
+
+아래 저작권자의 구성 요소에 MIT 라이선스가 적용됩니다.
+The MIT License below applies to the components of these copyright holders:
+
+Copyright (c) 2000-2026 The Legion of the Bouncy Castle Inc. (https://www.bouncycastle.org)
+    (BouncyCastle.Cryptography)
+Copyright (c) .NET Foundation and Contributors
+    (CommunityToolkit.Mvvm, Microsoft.Extensions.Configuration, Microsoft.Extensions.Configuration.Abstractions, Microsoft.Extensions.Configuration.Binder, Microsoft.Extensions.Configuration.CommandLine, Microsoft.Extensions.Configuration.EnvironmentVariables, Microsoft.Extensions.Configuration.FileExtensions, Microsoft.Extensions.Configuration.Json, Microsoft.Extensions.Configuration.UserSecrets, Microsoft.Extensions.DependencyInjection, Microsoft.Extensions.DependencyInjection.Abstractions, Microsoft.Extensions.Diagnostics, Microsoft.Extensions.Diagnostics.Abstractions, Microsoft.Extensions.FileProviders.Abstractions, Microsoft.Extensions.FileProviders.Physical, Microsoft.Extensions.FileSystemGlobbing, Microsoft.Extensions.Hosting, Microsoft.Extensions.Hosting.Abstractions, Microsoft.Extensions.Logging, Microsoft.Extensions.Logging.Abstractions, Microsoft.Extensions.Logging.Configuration, Microsoft.Extensions.Logging.Console, Microsoft.Extensions.Logging.Debug, Microsoft.Extensions.Logging.EventLog, Microsoft.Extensions.Logging.EventSource, Microsoft.Extensions.Options, Microsoft.Extensions.Options.ConfigurationExtensions, Microsoft.Extensions.Primitives, System.Numerics.Tensors)
+Copyright (c) 2015 Robin Rodricks and FluentFTP Contributors
+    (FluentFTP)
+Copyright (c) .NET Foundation. All rights reserved.
+    (Microsoft.Extensions.AI.Abstractions)
+Copyright (c) Microsoft Corporation
+    (Microsoft.ML.OnnxRuntime.DirectML, Microsoft.ML.OnnxRuntime.Managed)
+Copyright 2008-2026 Mark Heath
+    (NAudio.Core, NAudio.Wasapi)
+Copyright (c) Renci, Oleg Kapeljushnik, Gert Driesen and contributors
+    (SSH.NET)
+Copyright (c) 2021 Caelan Sayler; Copyright (c) 2024 Velopack Ltd.
+    (Velopack, Velopack Setup.exe / Update.exe)
+Copyright (c) 2024 sandrohanea
+    (Whisper.net, Whisper.net.Runtime, Whisper.net.Runtime.Vulkan)
+Copyright (c) 2021-2025 Leszek Pomianowski and WPF UI Contributors. https://lepo.co/
+    (WPF-UI, WPF-UI.Abstractions)
+Copyright (c) 2023-2026 The ggml authors
+    (whisper.cpp / ggml)
+Copyright (c) 2022 OpenAI
+    (Whisper models)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
