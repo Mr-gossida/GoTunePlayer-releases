@@ -1,32 +1,54 @@
 # GoTune Player
 
-A free music player for Windows: bit-perfect playback, native DSD, synced lyrics, a tag and file manager,
-and a now-playing screen with animated backgrounds and seek bar effects that move to the music.
+**The music player you hear with your eyes.**
+
+A free music player for Windows. Feel each song's mood in visuals: the screen takes on the album's mood,
+the seek bar dances to the beat, and the lyrics flow with the song. Play the music files on your PC and NAS, your way.
+No ads. No account. No personal data collected.
 
 [한국어 안내는 아래에 있습니다.](#한국어)
 
 <a href="https://apps.microsoft.com/detail/9mv76s6m771x?mode=direct"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft"/></a>
 
-![Music focus mode with the Fireworks seek bar](assets/focus-fireworks.png)
+![The music player you hear with your eyes](assets/store-01-stage.png)
+
+| | |
+|---|---|
+| ![Dazzling fireworks on every beat](assets/store-02-fireworks.png) | ![Lyrics that follow the song](assets/store-03-lyrics.png) |
+| ![A screen tinted by the album's mood](assets/store-05-cover-color.png) | ![Manage tags with ease](assets/store-08-tags.png) |
 
 ## Features
 
-- **Sound**: WASAPI exclusive mode. *Pass Through* sends your files to the DAC bit-perfect, at each song's
-  own sample rate. *Hi-Res (Upscale)* optionally upsamples by whole multiples (×2, ×4 or the highest your
-  device takes) with a choice of three filters, or converts to
-  DSD64/DSD128. DSD files (DSF, DFF) go out as they are (DoP). Equalizer, reverb and limiter.
-- **One library** for the music on your PC and in network folders on a NAS or server (WebDAV, FTP, SFTP, Samba).
-  FLAC, MP3, M4A, OGG, WAV, WMA, DSF and DFF.
-- **Lyrics**: synced lyrics, and GoTune can time plain lyrics to a song by itself, entirely on your PC.
-- **Tags and files**: edit tags, covers and lyrics and look them up on MusicBrainz, iTunes, Deezer and LRCLIB;
-  rename files from their tags, find duplicates, merge folders, with undo.
-- **Something to look at**: a now-playing screen tinted by the cover, music focus mode and a screen saver with
-  animated backgrounds (Aurora, Nebula, Warp, Street lights and more), and 15 seek bar effects (Fireworks,
-  Flame, Tesla coil, Shooting stars…). Each can be toned down or turned off.
-- Mini player, an always-on-top HUD for lyrics, global hotkeys, playing on from the tray.
-- English, 한국어, 日本語, 简体中文, 繁體中文.
+- **Visual effects**: a screen tinted by each song's album cover; 9 backgrounds, including Aurora, Nebula and
+  Street lights; 15 seek bar effects that dance to the beat, including Fireworks, Flame, Fireflies and Starlight;
+  a music focus mode and a screen saver that fill the whole screen. Each can be toned down or turned off.
+- **Lyrics that follow the song**: synced lyrics flow line by line. With plain lyrics, AI on this PC turns them
+  into synced lyrics; songs and lyrics are never sent anywhere. Keep the lyrics over other windows while you work
+  (mini player and HUD player).
+- **Your music, your way**: music from PC folders, NAS, cloud and shared folders in one list. Network songs play
+  instantly after the first listen. Favorites, Most played and playlists take you straight to the song you want.
+- **Tidy, without deleting**: missing tags, covers and lyrics found online, filling empty fields only; file names
+  tidied up from their tags; duplicates set aside, never deleted. Every step can be undone.
+- **Untouched, or tuned to taste**: bit-perfect output straight from the source, or a 10- and 31-band equalizer
+  to suit your ears.
+- Hotkeys, playing on from the tray, start with Windows. English, 한국어, 日本語, 简体中文, 繁體中文.
 
 ![The 15 seek bar effects](assets/seekbar-effects.png)
+
+### Advanced specs
+
+- Output modes: Standard, Hi-Res (Upscale), Pass Through.
+- *Pass Through*: bit-perfect output in WASAPI exclusive mode, at each song's own sample rate (with GoTune's
+  volume at 100%).
+- *Hi-Res (Upscale)*, optional: upsampling by whole multiples (×2, ×4 or the highest your device takes) with a
+  choice of three filters.
+- DSD (DSF, DFF): played as is over DoP when the DAC supports it. *DSD remastering* converts regular songs to
+  DSD64/DSD128.
+- 10- and 31-band equalizer with presets, reverb and limiter. Signal path view, maximum sample rate per device.
+- Formats: FLAC, MP3, M4A, OGG, WAV, WMA, DSF, DFF.
+- Network locations: NAS and Nextcloud (WebDAV), Windows shared folders, SFTP, FTP, FTPS.
+- Lookups: tags from MusicBrainz, iTunes and Deezer, lyrics from LRCLIB.
+- Play screen that grows with big windows (QHD, 4K), adjustable graphics quality.
 
 ## Download
 
@@ -64,14 +86,23 @@ Bugs and ideas are welcome in [Issues](https://github.com/Mr-gossida/GoTunePlaye
 
 ## 한국어
 
-Windows용 음악 플레이어 GoTune Player의 공식 배포 저장소입니다.
+**눈으로 듣는 감성 뮤직 플레이어, GoTune Player.**
 
-- 내 PC의 음악 폴더와 네트워크 폴더(WebDAV · FTP · SFTP · Samba)의 곡을 한 목록에서 재생
-- 단독 모드(WASAPI Exclusive)와 비트 퍼펙트 출력, DSD 그대로 출력(DoP)과 DSD 변환
-- 태그 · 커버 · 가사 편집, 온라인에서 태그 · 커버 · 가사 찾기
-- 노래를 듣고 싱크 가사 만들기 (PC 안에서 처리)
-- 파일 이름 정리, 중복 곡 찾기, 폴더 합치기
-- 미니 플레이어, HUD, 음악 집중 모드, 화면 보호기
+곡의 분위기를 비주얼로 느껴보세요. PC와 NAS의 음악 파일을 자유롭게 재생하세요.
+광고 없음. 계정 없음. 개인정보 수집 없음.
+
+이 저장소는 GoTune Player의 공식 배포 저장소입니다.
+
+- 앨범의 분위기로 물드는 화면, 오로라·성운·거리 불빛 등 배경 9가지
+- 불꽃놀이, 반딧불, 별빛 등 비트에 따라 춤추는 재생바 효과 15가지
+- 화면 가득 즐기는 음악 집중 모드와 화면 보호기
+- 노래에 맞춰 한 줄씩 흐르는 싱크 가사. 일반 가사가 있으면 AI가 이 PC에서 싱크 가사로 만들어 드립니다.
+  (노래와 가사는 외부로 보내지 않습니다.)
+- PC 폴더, NAS, 클라우드, 공유 폴더의 음악을 한 목록에서 재생
+- 빠진 태그, 커버, 가사만 온라인에서 찾아 채우기, 태그에 맞춰 파일 이름 정리
+- 중복 곡은 지우지 않고 따로 보관, 모든 작업은 되돌리기 가능
+- 원본 소스 그대로 BitPerfect 출력, 10·31밴드 이퀄라이저
+- 미니 플레이어, HUD 플레이어, 단축키, 트레이에서 계속 재생
 
 ### 내려받기
 
