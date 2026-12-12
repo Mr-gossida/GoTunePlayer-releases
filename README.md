@@ -14,6 +14,7 @@ No ads. No account. No personal data collected.
 
 | | |
 |---|---|
+| ![The main window: cover, lyrics and library on one screen](assets/store-00-main.png) | ![Your music, your way: the library](assets/store-07-library.png) |
 | ![Dazzling fireworks on every beat](assets/store-02-fireworks.png) | ![Lyrics that follow the song](assets/store-03-lyrics.png) |
 | ![A screen tinted by the album's mood](assets/store-05-cover-color.png) | ![Manage tags with ease](assets/store-08-tags.png) |
 
@@ -26,9 +27,13 @@ No ads. No account. No personal data collected.
   into synced lyrics; songs and lyrics are never sent anywhere. Keep the lyrics over other windows while you work
   (mini player and HUD player).
 - **Your music, your way**: music from PC folders, NAS, cloud and shared folders in one list. Network songs play
-  instantly after the first listen. Favorites, Most played and playlists take you straight to the song you want.
-- **Tidy, without deleting**: missing tags, covers and lyrics found online, filling empty fields only; file names
-  tidied up from their tags; duplicates set aside, never deleted. Every step can be undone.
+  instantly after the first listen. Browse by song, artist, album, folder or playlist, with song details in columns in
+  a wide window. GoTune shows where songs play from, be it one album, one artist or everything.
+- **Listening without gaps**: gapless playback, volume leveling by song or album (ReplayGain), and a sleep timer.
+- **Tidy, without deleting**: missing tags, covers and lyrics found online, filling empty fields only. One combined
+  search finds all three, and one click on a result puts them in. File names are tidied up from their tags, and
+  characters a file name can't hold become look-alikes (K/DA → K／DA). Duplicates are set aside, never deleted.
+  Every step can be undone.
 - **Untouched, or tuned to taste**: bit-perfect output straight from the source, or a 10- and 31-band equalizer
   to suit your ears.
 - Hotkeys, playing on from the tray, start with Windows. English, 한국어, 日本語, 简体中文, 繁體中文.
@@ -99,7 +104,10 @@ Bugs and ideas are welcome in [Issues](https://github.com/Mr-gossida/GoTunePlaye
 - 노래에 맞춰 한 줄씩 흐르는 싱크 가사. 일반 가사가 있으면 AI가 이 PC에서 싱크 가사로 만들어 드립니다.
   (노래와 가사는 외부로 보내지 않습니다.)
 - PC 폴더, NAS, 클라우드, 공유 폴더의 음악을 한 목록에서 재생
-- 빠진 태그, 커버, 가사만 온라인에서 찾아 채우기, 태그에 맞춰 파일 이름 정리
+- 전체 곡, 아티스트, 앨범, 폴더, 재생목록으로 찾고, 넓은 창에서는 곡 정보를 열로 보기
+- 곡 사이 끊김 없이 재생, 음량 평준화, 예약 종료
+- 빠진 태그, 커버, 가사를 통합 검색으로 한꺼번에 찾고, 결과를 한 번 눌러 넣기
+- 태그에 맞춰 파일 이름 정리, 파일 이름에 쓸 수 없는 문자는 모양이 비슷한 문자로 바꾸기 (K/DA → K／DA)
 - 중복 곡은 지우지 않고 따로 보관, 모든 작업은 되돌리기 가능
 - 원본 소스 그대로 BitPerfect 출력, 10·31밴드 이퀄라이저
 - 미니 플레이어, HUD 플레이어, 단축키, 트레이에서 계속 재생
