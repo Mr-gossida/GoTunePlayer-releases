@@ -23,12 +23,15 @@ No ads. No account. No personal data collected.
 - **Visual effects**: a screen tinted by each song's album cover; 9 backgrounds, including Aurora, Nebula and
   Street lights; 15 seek bar effects that dance to the beat, including Fireworks, Flame, Fireflies and Starlight;
   a music focus mode and a screen saver that fill the whole screen. Each can be toned down or turned off.
-- **Lyrics that follow the song**: synced lyrics flow line by line. With plain lyrics, AI on this PC turns them
-  into synced lyrics; songs and lyrics are never sent anywhere. Keep the lyrics over other windows while you work
-  (mini player and HUD player).
+- **Lyrics that follow the song**: synced lyrics flow line by line, and light up word by word where the timing of
+  the words is known. With plain lyrics, AI on this PC turns them into synced lyrics; it listens on your PC, and the
+  song is never sent anywhere. Keep the lyrics over other windows while you work (mini player and HUD player).
 - **Your music, your way**: music from PC folders, NAS, cloud and shared folders in one list. Network songs play
   instantly after the first listen. Browse by song, artist, album, folder or playlist, with song details in columns in
-  a wide window. GoTune shows where songs play from, be it one album, one artist or everything.
+  a wide window. GoTune shows where songs play from, be it one album, one artist or everything. Playlists saved as
+  files by other players can be imported.
+- **Listening history**: a calendar of album covers shows what you played on each day. It is kept on your PC,
+  with a copy in your own OneDrive if you want one.
 - **Listening without gaps**: gapless playback, volume leveling by song or album (ReplayGain), and a sleep timer.
 - **Tidy, without deleting**: missing tags, covers and lyrics found online, filling empty fields only. One combined
   search finds all three, and one click on a result puts them in. File names are tidied up from their tags, and
@@ -36,7 +39,7 @@ No ads. No account. No personal data collected.
   Every step can be undone.
 - **Untouched, or tuned to taste**: bit-perfect output straight from the source, or a 10- and 31-band equalizer
   to suit your ears.
-- Hotkeys, playing on from the tray, start with Windows. English, 한국어, 日本語, 简体中文, 繁體中文.
+- Hotkeys, playing on from the tray, start with Windows. English, 한국어, 日本語, 简体中文, 繁體中文, Español, Deutsch.
 
 ![The 15 seek bar effects](assets/seekbar-effects.png)
 
@@ -49,11 +52,11 @@ No ads. No account. No personal data collected.
   choice of three filters.
 - DSD (DSF, DFF): played as is over DoP when the DAC supports it. *DSD remastering* converts regular songs to
   DSD64/DSD128.
-- 10- and 31-band equalizer with presets, reverb and limiter. Signal path view, maximum sample rate per device.
-- Formats: FLAC, MP3, M4A, OGG, WAV, WMA, DSF, DFF.
+- 10- and 31-band equalizer with presets, reverb and limiter. Audio path view, maximum sample rate per device.
+- Formats: FLAC, MP3, M4A, OGG, Opus, WAV, AIFF, WavPack, APE, WMA, DSF, DFF, and albums in one file with a CUE sheet.
 - Network locations: NAS and Nextcloud (WebDAV), Windows shared folders, SFTP, FTP, FTPS.
 - Lookups: tags from MusicBrainz, iTunes and Deezer, lyrics from LRCLIB.
-- Play screen that grows with big windows (QHD, 4K), adjustable graphics quality.
+- Play screen that grows with big windows (QHD, 4K), effect levels from Maximum to Off.
 
 ## Download
 
@@ -103,14 +106,19 @@ Bugs and ideas are welcome in [Issues](https://github.com/Mr-gossida/GoTunePlaye
 - 화면 가득 즐기는 음악 집중 모드와 화면 보호기
 - 노래에 맞춰 한 줄씩 흐르는 싱크 가사. 일반 가사가 있으면 AI가 이 PC에서 싱크 가사로 만들어 드립니다.
   (노래와 가사는 외부로 보내지 않습니다.)
+- 부르는 단어가 하나씩 밝아지는 단어 싱크 가사. 단어마다 부르는 시간을 LRCLIB에서 찾을 수 있는 곡에서 나옵니다.
 - PC 폴더, NAS, 클라우드, 공유 폴더의 음악을 한 목록에서 재생
 - 전체 곡, 아티스트, 앨범, 폴더, 재생목록으로 찾고, 넓은 창에서는 곡 정보를 열로 보기
+- 다른 플레이어에서 파일로 저장한 재생목록 가져오기
+- 날마다 들은 음악을 달력으로 보는 청취 기록. 기록은 이 PC에 저장되고, 원하면 내 OneDrive에 백업할 수 있습니다.
 - 곡 사이 끊김 없이 재생, 음량 평준화, 예약 종료
 - 빠진 태그, 커버, 가사를 통합 검색으로 한꺼번에 찾고, 결과를 한 번 눌러 넣기
 - 태그에 맞춰 파일 이름 정리, 파일 이름에 쓸 수 없는 문자는 모양이 비슷한 문자로 바꾸기 (K/DA → K／DA)
 - 중복 곡은 지우지 않고 따로 보관, 모든 작업은 되돌리기 가능
 - 원본 소스 그대로 BitPerfect 출력, 10·31밴드 이퀄라이저
 - 미니 플레이어, HUD 플레이어, 단축키, 트레이에서 계속 재생
+- FLAC, MP3, M4A, OGG, Opus, WAV, AIFF, WavPack, APE, WMA, DSF, DFF. 한 파일로 된 앨범은 CUE 시트가 있으면 곡으로 나눠 재생
+- 한국어, English, 日本語, 简体中文, 繁體中文, Español, Deutsch
 
 ### 내려받기
 

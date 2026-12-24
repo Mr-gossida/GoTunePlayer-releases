@@ -30,6 +30,7 @@ a build, and reverse engineering it to debug those modifications, are permitted.
 
 - BouncyCastle.Cryptography 2.7.0  [MIT]  https://github.com/bcgit/bc-csharp
 - CommunityToolkit.Mvvm 8.4.2  [MIT]  https://github.com/CommunityToolkit/dotnet
+- Concentus 2.2.3  [BSD-3-Clause]  https://github.com/lostromb/concentus
 - FluentFTP 55.1.0  [MIT]  https://github.com/robinrodricks/FluentFTP
 - Microsoft.AI.DirectML 1.15.4  [Microsoft Software License Terms]  https://github.com/microsoft/DirectML
 - Microsoft.Extensions.AI.Abstractions 10.2.0  [MIT]  https://github.com/dotnet/extensions
@@ -64,6 +65,7 @@ a build, and reverse engineering it to debug those modifications, are permitted.
 - Microsoft.ML.OnnxRuntime.Managed 1.24.4  [MIT]  https://github.com/microsoft/onnxruntime
 - NAudio.Core 2.2.1  [MIT]  https://github.com/naudio/NAudio
 - NAudio.Wasapi 2.2.1  [MIT]  https://github.com/naudio/NAudio
+- NVorbis 0.10.5 (modified)  [MIT]  https://github.com/NVorbis/NVorbis
 - SSH.NET 2026.0.0  [MIT]  https://github.com/sshnet/SSH.NET
 - System.Numerics.Tensors 9.0.0  [MIT]  https://github.com/dotnet/runtime
 - TagLibSharp 2.3.0  [LGPL-2.1-only]  https://github.com/mono/taglib-sharp
@@ -74,7 +76,17 @@ a build, and reverse engineering it to debug those modifications, are permitted.
 - WPF-UI 4.3.0  [MIT]  https://github.com/lepoco/wpfui
 - WPF-UI.Abstractions 4.3.0  [MIT]  https://github.com/lepoco/wpfui
 - whisper.cpp / ggml (Whisper.net.Runtime에 포함된 whisper.dll, ggml-*.dll)  [MIT]  https://github.com/ggml-org/whisper.cpp
+- Monkey's Audio SDK 13.71에서 C#으로 옮긴 APE 디코더 (the APE decoder in GoTune.Core.dll, ported to C#)  [BSD-3-Clause]  https://www.monkeysaudio.com
 - Velopack 설치·업데이트 프로그램 (Setup.exe, Update.exe)  [MIT]  https://github.com/velopack/velopack
+
+헤드폰 맞춤 음향의 보정값 (Data\headphones-opra.json.gz / headphone correction data, a separate file):
+- OPRA 데이터베이스 (https://github.com/opra-project/OPRA)  [CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/]
+  고친 점: 그림 제외, 같은 제품 합침, 중복과 저역 통과 필터 보정값 제외, 추천 순서로 정렬, 검색용 이름 추가.
+  고친 파일에도 같은 라이선스가 적용되며, 사용권 계약(EULA.txt)의 제한은 이 파일에 적용되지 않습니다.
+  Changes: pictures left out, duplicate products joined, equal and low-pass corrections left out, put in order of
+  recommendation, names added for searching. The changed file is under the same license; the EULA's limits don't apply to it.
+- 보정값을 만든 곳 (made by): oratory1990 (https://www.reddit.com/r/oratory1990/), AutoEq (https://github.com/jaakkopasanen/AutoEq, MIT),
+  그리고 보정값마다 적힌 측정자들 (and the measurers named with each correction)
 
 앱이 처음 쓸 때 내려받는 모델 (설치 파일에는 들어 있지 않음 / downloaded on first use, not included):
 - OpenAI Whisper 음성 인식 모델 (ggml 형식, https://huggingface.co/ggerganov/whisper.cpp)  [MIT, Copyright (c) 2022 OpenAI]
@@ -106,6 +118,8 @@ Copyright (c) Microsoft Corporation
     (Microsoft.ML.OnnxRuntime.DirectML, Microsoft.ML.OnnxRuntime.Managed)
 Copyright 2008-2026 Mark Heath
     (NAudio.Core, NAudio.Wasapi)
+Copyright (c) 2020 Andrew Ward
+    (NVorbis)
 Copyright (c) Renci, Oleg Kapeljushnik, Gert Driesen and contributors
     (SSH.NET)
 Copyright (c) 2021 Caelan Sayler; Copyright (c) 2024 Velopack Ltd.
@@ -118,6 +132,8 @@ Copyright (c) 2023-2026 The ggml authors
     (whisper.cpp / ggml)
 Copyright (c) 2022 OpenAI
     (Whisper models)
+Copyright (c) 2018-2022 Jaakko Pasanen
+    (AutoEq)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -136,4 +152,62 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+Concentus (Opus) - BSD 3-Clause License
+==============================================================================
+
+Copyright (c) by various holding parties, including (but not limited to): 
+Skype Limited, Xiph.Org Foundation, CSIRO, Microsoft Corporation,
+Jean-Marc Valin, Gregory Maxwell, Mark Borgerding, Timothy B. Terriberry,
+Logan Stromberg. All rights are reserved by their respective holders.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of Internet Society, IETF or IETF Trust, nor the
+   names of specific contributors, may be used to endorse or promote
+   products derived from this software without specific prior written
+   permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+This repository and its redistributable packages contain independently compiled
+versions of the Opus C reference library, which is maintained by Xiph.org and the
+Opus open-source contributors. The source code for these libraries is freely available
+at https://gitlab.xiph.org/xiph/opus/-/tags/v1.5.2, and all binaries are being
+redistributed to you under the same terms of the general Opus license dictated above.
+
+==============================================================================
+Monkey's Audio (APE) - BSD 3-Clause License
+==============================================================================
+
+Monkey's Audio License Agreement (3 clause BSD)
+
+Copyright 2000-2027 Matthew T. Ashland. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+1) Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+2) Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+3) Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
