@@ -20,9 +20,12 @@ No ads. No account. No personal data collected.
 
 ## Features
 
-- **Visual effects**: a screen tinted by each song's album cover; 9 backgrounds, including Aurora, Nebula and
-  Street lights; 15 seek bar effects that dance to the beat, including Fireworks, Flame, Fireflies and Starlight;
-  a music focus mode and a screen saver that fill the whole screen. Each can be toned down or turned off.
+- **Visual effects**: a screen tinted by each song's album cover; 14 backgrounds, including Aurora, Snow, Sunset and
+  Street lights; 16 seek bar effects that dance to the beat, including Fireworks, Flame, Fireflies and Starlight;
+  a music focus mode and a screen saver that fill the whole screen. The effects can follow the mood of each song,
+  and each can be toned down or turned off.
+- **K-pop concert**: a concert hall in the background, where singers, dancers and bands perform to the song playing,
+  with lights, dances and a finale that change from song to song.
 - **Lyrics that follow the song**: synced lyrics flow line by line, and light up word by word where the timing of
   the words is known. With plain lyrics, AI on this PC times them word by word; it listens on your PC, and the
   song is never sent anywhere. Keep the lyrics over other windows while you work (mini player and HUD player).
@@ -30,6 +33,10 @@ No ads. No account. No personal data collected.
   instantly after the first listen. Browse by song, artist, album, folder or playlist, with song details in columns in
   a wide window. GoTune shows where songs play from, be it one album, one artist or everything. Playlists saved as
   files by other players can be imported.
+- **A play screen of your own**: a listening layout with needle level meters and the waveform of the whole song, or the
+  list and the lyrics together beside a large cover.
+- **Internet radio**: add a station's address, or import a playlist file that holds some, and listen to it from your
+  playlists. No list of stations is included.
 - **Listening history**: a calendar of album covers shows what you played on each day. It is kept on your PC,
   with a copy in your own OneDrive if you want one.
 - **Listening without gaps**: gapless playback, volume leveling by song or album (ReplayGain), and a sleep timer.
@@ -42,7 +49,7 @@ No ads. No account. No personal data collected.
 - A full backup of playlists, history and settings in one file, by hand or automatically.
 - Hotkeys, playing on from the tray, start with Windows. English, 한국어, 日本語, 简体中文, 繁體中文, Español, Deutsch.
 
-![The 15 seek bar effects](assets/seekbar-effects.png)
+![Seek bar effects](assets/seekbar-effects.png)
 
 ### Advanced specs
 
@@ -56,6 +63,7 @@ No ads. No account. No personal data collected.
 - 10- and 31-band equalizer with presets, reverb and limiter. Audio path view, maximum sample rate per device.
 - Formats: FLAC, MP3, M4A, OGG, Opus, WAV, AIFF, WavPack, APE, WMA, DSF, DFF, and albums in one file with a CUE sheet.
 - Network locations: NAS and Nextcloud (WebDAV), Windows shared folders, SFTP, FTP, FTPS.
+- Internet radio: station addresses, and M3U, M3U8, PLS and XSPF files with them.
 - Lookups: tags from MusicBrainz, iTunes and Deezer, lyrics from LRCLIB.
 - Play screen that grows with big windows (QHD, 4K), effect levels from Maximum to Off.
 
@@ -102,13 +110,17 @@ Bugs and ideas are welcome in [Issues](https://github.com/Mr-gossida/GoTunePlaye
 
 이 저장소는 GoTune Player의 공식 배포 저장소입니다.
 
-- 앨범의 분위기로 물드는 화면, 오로라·성운·거리 불빛 등 배경 9가지
-- 불꽃놀이, 반딧불, 별빛 등 비트에 따라 춤추는 재생바 효과 15가지
+- 앨범의 분위기로 물드는 화면, 오로라·눈·노을·거리 불빛 등 배경 14가지
+- 가수와 댄서, 밴드가 곡에 맞춰 공연하는 K-POP 콘서트 배경. 조명과 안무, 피날레가 곡마다 다릅니다.
+- 불꽃놀이, 반딧불, 별빛 등 비트에 따라 춤추는 재생바 효과 16가지
+- 곡의 분위기에 맞춰 저절로 바뀌는 화면 효과
 - 화면 가득 즐기는 음악 집중 모드와 화면 보호기
 - 노래에 맞춰 한 줄씩 흐르는 싱크 가사. 일반 가사가 있으면 AI가 이 PC에서 단어까지 시간을 맞춰 드립니다.
   (노래와 가사는 외부로 보내지 않습니다.)
 - 부르는 단어가 하나씩 밝아지는 단어 싱크 가사. 단어마다 부르는 시간은 LRCLIB에서 찾거나 이 PC에서 만듭니다.
+- 바늘이 움직이는 레벨 미터와 곡 전체의 파형을 보며 듣는 감상 레이아웃, 목록과 가사를 한쪽에 모은 레이아웃
 - PC 폴더, NAS, 클라우드, 공유 폴더의 음악을 한 목록에서 재생
+- 방송 주소를 추가해 듣는 인터넷 라디오 (방송국 목록은 들어 있지 않습니다)
 - 전체 곡, 아티스트, 앨범, 폴더, 재생목록으로 찾고, 넓은 창에서는 곡 정보를 열로 보기
 - 다른 플레이어에서 파일로 저장한 재생목록 가져오기
 - 날마다 들은 음악을 달력으로 보는 청취 기록. 기록은 이 PC에 저장되고, 원하면 내 OneDrive에 백업할 수 있습니다.

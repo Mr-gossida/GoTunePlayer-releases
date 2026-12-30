@@ -78,6 +78,8 @@ a build, and reverse engineering it to debug those modifications, are permitted.
 - whisper.cpp / ggml (Whisper.net.Runtime에 포함된 whisper.dll, ggml-*.dll)  [MIT]  https://github.com/ggml-org/whisper.cpp
 - Monkey's Audio SDK 13.71에서 C#으로 옮긴 APE 디코더 (the APE decoder in GoTune.Core.dll, ported to C#)  [BSD-3-Clause]  https://www.monkeysaudio.com
 - Velopack 설치·업데이트 프로그램 (Setup.exe, Update.exe)  [MIT]  https://github.com/velopack/velopack
+- Windows SDK의 .NET용 라이브러리 (the Windows SDK's libraries for .NET: Microsoft.Windows.SDK.NET.dll, WinRT.Runtime.dll)  [Microsoft Software License Terms]  https://aka.ms/WinSDKLicenseURL
+- .NET 런타임과 WPF (Microsoft Store 판에만 포함 / the .NET runtime and WPF, in the Microsoft Store edition only)  [MIT]  https://github.com/dotnet/dotnet
 
 헤드폰 맞춤 음향의 보정값 (Data\headphones-opra.json.gz / headphone correction data, a separate file):
 - OPRA 데이터베이스 (https://github.com/opra-project/OPRA)  [CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/]
@@ -87,6 +89,11 @@ a build, and reverse engineering it to debug those modifications, are permitted.
   recommendation, names added for searching. The changed file is under the same license; the EULA's limits don't apply to it.
 - 보정값을 만든 곳 (made by): oratory1990 (https://www.reddit.com/r/oratory1990/), AutoEq (https://github.com/jaakkopasanen/AutoEq, MIT),
   그리고 보정값마다 적힌 측정자들 (and the measurers named with each correction)
+
+K-POP 콘서트의 화면에 쓰는 글꼴 (GoTune.dll 안에 그대로 / fonts for the stage's screens, unchanged, inside GoTune.dll)  [SIL OFL 1.1, Fonts-OFL.txt]:
+- 검은고딕 (Black Han Sans), 송명 (Song Myung), 나눔손글씨 붓 (Nanum Brush Script)  https://github.com/google/fonts
+  글꼴에는 이 라이선스만 적용되며, 사용권 계약(EULA.txt)의 제한은 글꼴에 적용되지 않습니다.
+  The fonts are under this license alone; the EULA's limits don't apply to them.
 
 앱이 처음 쓸 때 내려받는 모델 (설치 파일에는 들어 있지 않음 / downloaded on first use, not included):
 - OpenAI Whisper 음성 인식 모델 (ggml 형식, https://huggingface.co/ggerganov/whisper.cpp)  [MIT, Copyright (c) 2022 OpenAI]
@@ -98,6 +105,8 @@ a build, and reverse engineering it to debug those modifications, are permitted.
 - DirectML-LICENSE.txt            Microsoft.AI.DirectML (DirectML.dll)
 - DirectML-ThirdPartyNotices.txt  Microsoft.AI.DirectML
 - OnnxRuntime-ThirdPartyNotices.txt  Microsoft.ML.OnnxRuntime
+- DotNet-ThirdPartyNotices.txt    .NET 런타임 (Microsoft Store 판에만 포함 / in the Microsoft Store edition only)
+- Fonts-OFL.txt                   Black Han Sans, Song Myung, Nanum Brush Script
 
 ==============================================================================
 MIT License
@@ -109,7 +118,7 @@ The MIT License below applies to the components of these copyright holders:
 Copyright (c) 2000-2026 The Legion of the Bouncy Castle Inc. (https://www.bouncycastle.org)
     (BouncyCastle.Cryptography)
 Copyright (c) .NET Foundation and Contributors
-    (CommunityToolkit.Mvvm, Microsoft.Extensions.Configuration, Microsoft.Extensions.Configuration.Abstractions, Microsoft.Extensions.Configuration.Binder, Microsoft.Extensions.Configuration.CommandLine, Microsoft.Extensions.Configuration.EnvironmentVariables, Microsoft.Extensions.Configuration.FileExtensions, Microsoft.Extensions.Configuration.Json, Microsoft.Extensions.Configuration.UserSecrets, Microsoft.Extensions.DependencyInjection, Microsoft.Extensions.DependencyInjection.Abstractions, Microsoft.Extensions.Diagnostics, Microsoft.Extensions.Diagnostics.Abstractions, Microsoft.Extensions.FileProviders.Abstractions, Microsoft.Extensions.FileProviders.Physical, Microsoft.Extensions.FileSystemGlobbing, Microsoft.Extensions.Hosting, Microsoft.Extensions.Hosting.Abstractions, Microsoft.Extensions.Logging, Microsoft.Extensions.Logging.Abstractions, Microsoft.Extensions.Logging.Configuration, Microsoft.Extensions.Logging.Console, Microsoft.Extensions.Logging.Debug, Microsoft.Extensions.Logging.EventLog, Microsoft.Extensions.Logging.EventSource, Microsoft.Extensions.Options, Microsoft.Extensions.Options.ConfigurationExtensions, Microsoft.Extensions.Primitives, System.Numerics.Tensors)
+    (CommunityToolkit.Mvvm, Microsoft.Extensions.Configuration, Microsoft.Extensions.Configuration.Abstractions, Microsoft.Extensions.Configuration.Binder, Microsoft.Extensions.Configuration.CommandLine, Microsoft.Extensions.Configuration.EnvironmentVariables, Microsoft.Extensions.Configuration.FileExtensions, Microsoft.Extensions.Configuration.Json, Microsoft.Extensions.Configuration.UserSecrets, Microsoft.Extensions.DependencyInjection, Microsoft.Extensions.DependencyInjection.Abstractions, Microsoft.Extensions.Diagnostics, Microsoft.Extensions.Diagnostics.Abstractions, Microsoft.Extensions.FileProviders.Abstractions, Microsoft.Extensions.FileProviders.Physical, Microsoft.Extensions.FileSystemGlobbing, Microsoft.Extensions.Hosting, Microsoft.Extensions.Hosting.Abstractions, Microsoft.Extensions.Logging, Microsoft.Extensions.Logging.Abstractions, Microsoft.Extensions.Logging.Configuration, Microsoft.Extensions.Logging.Console, Microsoft.Extensions.Logging.Debug, Microsoft.Extensions.Logging.EventLog, Microsoft.Extensions.Logging.EventSource, Microsoft.Extensions.Options, Microsoft.Extensions.Options.ConfigurationExtensions, Microsoft.Extensions.Primitives, System.Numerics.Tensors, .NET runtime, WPF)
 Copyright (c) 2015 Robin Rodricks and FluentFTP Contributors
     (FluentFTP)
 Copyright (c) .NET Foundation. All rights reserved.
