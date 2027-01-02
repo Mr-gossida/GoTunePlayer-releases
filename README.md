@@ -20,8 +20,8 @@ No ads. No account. No personal data collected.
 
 ## Features
 
-- **Visual effects**: a screen tinted by each song's album cover; 14 backgrounds, including Aurora, Snow, Sunset and
-  Street lights; 16 seek bar effects that dance to the beat, including Fireworks, Flame, Fireflies and Starlight;
+- **Visual effects**: a screen tinted by each song's album cover; 17 backgrounds, including the four seasons of one
+  town, a rainy night street and Aurora; 16 seek bar effects that dance to the beat, including Fireworks, Flame, Fireflies and Starlight;
   a music focus mode and a screen saver that fill the whole screen. The effects can follow the mood of each song,
   and each can be toned down or turned off.
 - **K-pop concert**: a concert hall in the background, where singers, dancers and bands perform to the song playing,
@@ -43,9 +43,12 @@ No ads. No account. No personal data collected.
 - **Tidy, without deleting**: missing tags, covers and lyrics found online, filling empty fields only. Auto-fill
   finds all three, and one click on a result puts them in. File names are tidied up from their tags, and
   characters a file name can't hold become look-alikes (K/DA → K／DA). Duplicates are set aside, never deleted.
-  Every step can be undone.
+  Tidying files can be undone.
 - **Untouched, or tuned to taste**: bit-perfect output straight from the source, or a 10- and 31-band equalizer
   to suit your ears.
+- **Sound from other apps**: hear another app's music through GoTune's equalizer, or let only the visuals move to it
+  (picking a single app needs Windows 11).
+- **Lights**: Philips Hue lights that glow with the music and the background.
 - A full backup of playlists, history and settings in one file, by hand or automatically.
 - Hotkeys, playing on from the tray, start with Windows. English, 한국어, 日本語, 简体中文, 繁體中文, Español, Deutsch.
 
@@ -110,7 +113,7 @@ Bugs and ideas are welcome in [Issues](https://github.com/Mr-gossida/GoTunePlaye
 
 이 저장소는 GoTune Player의 공식 배포 저장소입니다.
 
-- 앨범의 분위기로 물드는 화면, 오로라·눈·노을·거리 불빛 등 배경 14가지
+- 앨범의 분위기로 물드는 화면, 한 마을의 봄·여름·가을·겨울, 비 오는 밤거리, 오로라 등 배경 17가지
 - 가수와 댄서, 밴드가 곡에 맞춰 공연하는 K-POP 콘서트 배경. 조명과 안무, 피날레가 곡마다 다릅니다.
 - 불꽃놀이, 반딧불, 별빛 등 비트에 따라 춤추는 재생바 효과 16가지
 - 곡의 분위기에 맞춰 저절로 바뀌는 화면 효과
@@ -127,8 +130,10 @@ Bugs and ideas are welcome in [Issues](https://github.com/Mr-gossida/GoTunePlaye
 - 곡 사이 끊김 없이 재생, 음량 평준화, 예약 종료
 - 빠진 태그, 커버, 가사를 자동 채우기로 한꺼번에 찾고, 결과를 한 번 눌러 넣기
 - 태그에 맞춰 파일 이름 정리, 파일 이름에 쓸 수 없는 문자는 모양이 비슷한 문자로 바꾸기 (K/DA → K／DA)
-- 중복 곡은 지우지 않고 따로 보관, 모든 작업은 되돌리기 가능
+- 중복 곡은 지우지 않고 따로 보관, 파일 정리는 되돌리기 가능
 - 원본 소스 그대로 BitPerfect 출력, 10·31밴드 이퀄라이저
+- 다른 앱의 음악을 GoTune의 이퀄라이저로 듣거나, 그 음악에 맞춰 화면만 움직이는 외부 소리 (앱 하나만 고르려면 Windows 11 필요)
+- 음악과 배경에 맞춰 빛나는 Philips Hue 조명 연결
 - 재생목록, 기록과 설정을 파일 하나로 저장하는 전체 백업과 자동 백업
 - 미니 플레이어, HUD 플레이어, 단축키, 트레이에서 계속 재생
 - FLAC, MP3, M4A, OGG, Opus, WAV, AIFF, WavPack, APE, WMA, DSF, DFF. 한 파일로 된 앨범은 CUE 시트가 있으면 곡으로 나눠 재생
